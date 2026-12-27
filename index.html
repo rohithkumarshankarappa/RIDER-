@@ -1,0 +1,19 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>RideVibe</title>
+<meta name="claude:search" content="RideVibe is a prototype website for motorcycle riders with a level check, rider crews, group registration, route maps, rental links and a safety checklist. Rugged adventure-touring styling in olive and rust.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,600;1,800&display=swap" rel="stylesheet">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#111113">
+<link rel="stylesheet" href="css/styles.css">
+<div id="load" role="status"><div class="logo">RIDE<b>VIBE</b></div><small>Starting your engine…</small></div>
+<div class="app"><aside><div class="logo"><svg viewBox="0 0 100 34" width="100" aria-hidden="true"><path d="M2 32L34 6l12 12L60 2l38 30" fill="none" stroke="#fff" stroke-width="4"/></svg><br>RIDE<b>VIBE</b></div><nav id="nav"></nav><img src="assets/photo-3.jpg" alt="Ride safe. Ride together."></aside><div class="col"><div class="top"><input id="q" placeholder="Search destinations, press Enter" aria-label="Search destinations"><button class="av" data-soon="No notifications yet." aria-label="Notifications">🔔</button><button data-t="Profile" aria-label="Profile">👤</button></div><main id="main"></main><p id="soon" role="status" style="padding:0 20px"></p></div></div>
+<details id="sos"><div><a class="btn cta" href="tel:112">Call 112 emergency</a><a class="btn" href="tel:108">Call 108 ambulance</a><button data-x="loc">Add my location to messages</button><a class="btn" id="wa" target="_blank" rel="noopener" href="https://wa.me/?text=I%20need%20help.%20Please%20call%20me.">WhatsApp for help</a><a class="btn" id="sms" href="sms:?&body=I%20need%20help.%20Please%20call%20me.">Text emergency contact</a><small id="locs" role="status">Messages open ready to send. You press send.</small></div><summary>SOS</summary></details>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/echarts@4.9.0/dist/echarts.min.js" onload="var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/echarts@4.9.0/map/js/world.js';s.onload=draw;document.body.append(s)"></script>
+
+<script>if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
